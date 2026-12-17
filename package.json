@@ -1,0 +1,17 @@
+{
+  "name": "ceramic-artists-guide",
+  "version": "0.1.0",
+  "description": "Beginner manual for potters & ceramic artists tracking glaze tests, firing schedules, form development, and studio safety.",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test tests/test.js"
+  },
+  "keywords": ["ceramics", "glaze", "kiln", "beginner"],
+  "author": "Dylan Asdale",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
